@@ -1,0 +1,10 @@
+/tmp/claude-1000/-home-marvin-Documents-Projects-minesweeper/5ca1f89a-0730-43b9-9acb-d16453f994ff/scratchpad/p2p-link/target/debug/deps/js_sys-f51eeb4c0e5a7145.d: /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/lib.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/mod.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/queue.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/task/singlethread.rs
+
+/tmp/claude-1000/-home-marvin-Documents-Projects-minesweeper/5ca1f89a-0730-43b9-9acb-d16453f994ff/scratchpad/p2p-link/target/debug/deps/libjs_sys-f51eeb4c0e5a7145.rlib: /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/lib.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/mod.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/queue.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/task/singlethread.rs
+
+/tmp/claude-1000/-home-marvin-Documents-Projects-minesweeper/5ca1f89a-0730-43b9-9acb-d16453f994ff/scratchpad/p2p-link/target/debug/deps/libjs_sys-f51eeb4c0e5a7145.rmeta: /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/lib.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/mod.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/queue.rs /home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/task/singlethread.rs
+
+/home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/lib.rs:
+/home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/mod.rs:
+/home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/queue.rs:
+/home/marvin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/js-sys-0.3.104/src/futures/task/singlethread.rs:
